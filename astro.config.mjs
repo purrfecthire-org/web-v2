@@ -28,6 +28,8 @@ const legacyRedirects = {
     '/offer-acceleration/preguntas': 'https://purrfect-hire-apply.lovable.app/apply/offer-accelerator',
     '/offer-acceleration/te-suena': '/offer-acceleration/',
     '/offer-acceleration/espejo': '/offer-acceleration/',
+    // Role whose public address changed; keep links already shared working.
+    '/roles/senior-backend-engineer-python-django-consumer-privacy-remot-hlt2h8': '/roles/senior-backend-engineer-python-django-k7m4xq/',
     // Spanish: the site is English only.
     '/es': '/',
     '/es/kate': '/#kate',
